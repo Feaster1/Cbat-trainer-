@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<rect width="512" height="512" rx="112" fill="#0b2a4a"/>
+<path d="M256 74 291 218 435 278 435 315 278 291 256 438 234 291 77 315 77 278 221 218Z" fill="#fff"/>
+<path d="M256 74 291 218 256 203 221 218Z" fill="#8ecbff"/>
+<text x="256" y="390" font-family="Arial,sans-serif" font-size="48" font-weight="700" text-anchor="middle" fill="#fff">CBAT</text>
+</svg>
